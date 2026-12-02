@@ -56,3 +56,16 @@ if ("IntersectionObserver" in window) {
 } else {
   items.forEach((el) => el.classList.add("in"));
 }
+
+// Email button: shows the address on first click, opens the mail app on the next
+document.querySelectorAll(".email-reveal").forEach((btn) => {
+  btn.addEventListener("click", (e) => {
+    const address = btn.dataset.user + "@" + btn.dataset.domain;
+    if (!btn.classList.contains("revealed")) {
+      e.preventDefault();
+      btn.textContent = address;
+      btn.href = "mailto:" + address;
+      btn.classList.add("revealed");
+    }
+  });
+});
