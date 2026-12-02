@@ -581,6 +581,18 @@ h3 a:hover { text-decoration: underline; text-decoration-color: var(--accent); t
 .footer a:hover { color: var(--ink); }
 
 
+/* Blog list */
+
+.row-desc {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+.post-rows .row-date { color: var(--accent); font-weight: 500; }
+
 /* Inner pages */
 
 .nav a.active { color: var(--ink); font-weight: 600; }
